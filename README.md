@@ -4,6 +4,15 @@
 
 內容有故事時間線、人物檔案、36 種怪物的照片與數值、八個區域的地圖、57 份遊戲文件全文、流程、結局與機率。
 
+![鬼學姐](img/scene/senior.jpg)
+
+| | |
+| --- | --- |
+| ![研究棟走廊](img/scene/res-hall.jpg) | ![舊軍用坑道](img/scene/tunnel.jpg) |
+| ![拼接體](img/scene/stitch.jpg) | ![紅衣新娘](img/scene/bride.jpg) |
+
+更多實際場景畫面在設定集的「實景」。
+
 ## 怎麼看
 
 **[點這裡直接看](https://akagi4230.github.io/night-rules-guide/)**，手機和電腦都可以。
@@ -14,5 +23,7 @@
 
 - 遊戲：https://akagi4230.github.io/horror_game_create/
 - 遊戲原始碼：https://github.com/Akagi4230/horror_game_create
+
+人物的基礎模型與部分衣服、頭髮、皮膚材質改自 [MakeHuman](http://www.makehumancommunity.org/)（CC0）。
 
 故事設定在南投霧社附近，但是霧嶺、村莊與屠村事件、學校、研究所與所有人物皆為虛構，與霧社事件及任何真實部落、學校無關。

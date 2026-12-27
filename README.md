@@ -11,7 +11,7 @@
 | ![研究棟走廊](img/scene/res-hall.jpg) | ![舊軍用坑道](img/scene/tunnel.jpg) |
 | ![拼接體](img/scene/stitch.jpg) | ![紅衣新娘](img/scene/bride.jpg) |
 
-更多實際場景畫面在設定集的「實景」。
+更多實際場景畫面在設定集的「實景」，[實際遊玩影片](https://akagi4230.github.io/night-rules-guide/#play)在「影片」。
 
 ## 怎麼看
 

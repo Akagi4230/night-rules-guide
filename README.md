@@ -24,6 +24,6 @@
 - 遊戲：https://akagi4230.github.io/horror_game_create/
 - 遊戲原始碼：https://github.com/Akagi4230/horror_game_create
 
-人物的基礎模型與部分衣服、頭髮、皮膚材質改自 [MakeHuman](http://www.makehumancommunity.org/)（CC0）。
+人物的基礎模型與部分衣服、頭髮、皮膚材質改自 [MakeHuman](http://www.makehumancommunity.org/)（CC0）。臉部模型改自 [ICT-FaceKit](https://github.com/ICT-VGL/ICT-FaceKit)（MIT，Copyright © 2020 USC Institute for Creative Technologies）。
 
 故事設定在南投霧社附近，但是霧嶺、村莊與屠村事件、學校、研究所與所有人物皆為虛構，與霧社事件及任何真實部落、學校無關。
